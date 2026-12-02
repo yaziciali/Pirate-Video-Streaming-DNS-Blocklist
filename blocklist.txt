@@ -2,8 +2,8 @@
 ! Title: Dynamic Pirate Video & Streaming DNS Blocklist
 ! Description: Auto-updated AdGuard DNS filter tracking illegal streaming sites & mirrors.
 ! Version: 1.0
-! Last modified: 2026-12-01T00:48:11Z
-! Total Rules: 38
+! Last modified: 2026-12-02T09:56:47Z
+! Total Rules: 37
 !
 ! ==============================================================================
 ! JOKER (WILDCARD) VE DEĞİŞMEYEN STATİK KURALLAR
@@ -38,8 +38,7 @@
 ||mixdrop.to^
 ||filelions.to^
 ||streamwish.to^
+||click-v4.junimedclk.com^
 ||filmmodu.org^
 ||fullhdfilmizlesene.now^
 ||hdfilmcehennemi.nl^
-||ww547.dizipal.com^
-||ww547.sezonlukdizi.vip^
