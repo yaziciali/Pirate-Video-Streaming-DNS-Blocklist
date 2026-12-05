@@ -2,7 +2,7 @@
 ! Title: Dynamic Pirate Video & Streaming DNS Blocklist
 ! Description: Auto-updated AdGuard DNS filter tracking illegal streaming sites & mirrors.
 ! Version: 1.0
-! Last modified: 2026-12-04T12:25:57Z
+! Last modified: 2026-12-05T05:37:12Z
 ! Total Rules: 38
 !
 ! ==============================================================================
